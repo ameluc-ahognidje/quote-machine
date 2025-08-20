@@ -1,0 +1,128 @@
+
+@media (prefers-reduced-motion: no-preference) {
+    * {
+            scroll-behavior: smooth;
+    }
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {}
+
+:root {
+    --bg-main: rgb(254, 185, 82);
+    --bg-sub: rgb(249, 216, 168);
+    --accent-main: rgb(41, 172, 228);
+    --accent-sub: rgb(41, 172, 228);
+    --text-main: rgb(255, 255, 255);
+    --text-sub: rgb(80, 80, 80);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.frame {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header {
+    position: fixed;
+    top: 16px;
+    width: 100%;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    padding: 0 0 16px;
+}
+.container-title {
+    height: fit-content;
+    width: fit-content;
+}
+#title {
+    color: var(--text-main);
+}
+
+.main {
+    background-color: var(--bg-sub);
+    border-radius: 44px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) inset;
+    height: fit-content;
+    width: fit-content;
+    max-width: 880px;
+    padding: 24px;
+}
+
+.container-input {
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: 40px;
+    width: 100%;
+}
+#number {
+    border-radius: 16px;
+    border: none;
+    padding: 16px;
+    height: 100%;
+    width: 100%;
+}
+
+.container-button {
+    height: fit-content;
+    width: 50%;
+}
+#convert-btn {
+    width: 100%;
+}
+
+.output-group {
+    display: none;
+}
+.container-output {
+    height: fit-content;
+    width: fit-content;
+}
+.result {
+    color: var(--text-main);
+}
+
+.helper-1 {
+    height: 24px;
+}
+.helper-2 {
+    height: 24px;
+}
+.helper-3 {
+    height: 24px;
+}
+
+.footer {
+    position: fixed;
+    bottom: 8px;
+}
+#credit {
+    color: var(--text-sub);
+}
